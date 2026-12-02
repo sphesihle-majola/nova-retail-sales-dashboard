@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Retail Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Nova Retail</h1>
+        <p>Business Intelligence Dashboard</p>
+    </header>
+
+    <main class="container">
+
+        <section class="overview">
+            <h2>Sales Overview - 2025</h2>
+            <p>Monitor your overall business performance.</p>
+        </section>
+
+        <!-- Branch filter -->
+        
+<section class="filters">
+
+    <label for="branchFilter">Select Branch:</label>
+
+    <select id="branchFilter">
+        <option value="All">All Branches</option>
+        <option value="Durban">Durban</option>
+        <option value="Empangeni">Empangeni</option>
+        <option value="Richards Bay">Richards Bay</option>
+    </select>
+
+    <label for="categoryFilter">Select Category:</label>
+
+    <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Home Appliances">Home Appliances</option>
+    </select>
+
+</section>
+
+        <!-- KPI cards -->
+        <section class="kpi-grid">
+
+            <div class="kpi-card">
+                <h3>Total Revenue</h3>
+                <p id="totalRevenue">
+                    R{{ "{:,.2f}".format(kpis["total_revenue"]) }}
+                </p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Total Transactions</h3>
+                <p id="totalTransactions">
+                    {{ "{:,}".format(kpis["total_transactions"]) }}
+                </p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Total Units Sold</h3>
+                <p id="totalUnits">
+                    {{ "{:,}".format(kpis["total_units"]) }}
+                </p>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Average Transaction</h3>
+                <p id="averageTransaction">
+                    R{{ "{:,.2f}".format(kpis["average_transaction"]) }}
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Dashboard charts -->
+        <section class="charts-grid">
+
+            <div class="chart-card monthly-chart">
+                <h3>Monthly Revenue Trend</h3>
+
+                <div class="chart-container">
+                    <canvas id="monthlyChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <h3>Branch Performance</h3>
+
+                <div class="chart-container">
+                    <canvas id="branchChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <h3>Category Revenue Distribution</h3>
+
+                <div class="chart-container">
+                    <canvas id="categoryChart"></canvas>
+                </div>
+            </div>
+
+        
+            <!-- Product revenue chart -->
+            <div class="chart-card">
+                <h3>Product Revenue Performance</h3>
+
+                <div class="chart-container">
+                    <canvas id="productRevenueChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Product units chart -->
+            <div class="chart-card">
+                <h3>Product Units Sold</h3>
+
+                <div class="chart-container">
+                    <canvas id="productUnitsChart"></canvas>
+                </div>
+            </div>
+</section>
+
+<section class="insights-section">
+
+    <h2>Business Insights</h2>
+
+    <p class="insights-description">
+        Automatically generated from selected sales data.
+    </p>
+
+    <div id="insightsGrid" class="insights-grid"></div>
+
+    <div class="recommendations-card">
+
+        <h3>Management Recommendations</h3>
+
+        <ul id="recommendationsList"></ul>
+
+        <p class="insights-note">
+            These insights are based on synthetic sales data
+            and are intended for demonstration purposes.
+        </p>
+
+    </div>
+
+</section>
+        <p id="errorMessage" role="alert"></p>
+
+    </main>
+
+    <footer>
+        <p>Nova Retail | Synthetic Sales Data</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

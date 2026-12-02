@@ -1,0 +1,1001 @@
+Sale_ID,Date,Branch,Category,Product,Quantity,Unit_Price,Revenue
+1,2025-12-15,Richards Bay,Home Appliances,Toaster,4,400,1600
+2,2025-01-21,Richards Bay,Electronics,Keyboard,5,450,2250
+3,2025-08-03,Richards Bay,Electronics,Mouse,3,250,750
+4,2025-04-10,Richards Bay,Electronics,Keyboard,5,450,2250
+5,2025-09-15,Empangeni,Home Appliances,Microwave,5,1800,9000
+6,2025-07-11,Durban,Home Appliances,Microwave,2,1800,3600
+7,2025-11-10,Empangeni,Electronics,Laptop,4,8000,32000
+8,2025-12-11,Durban,Home Appliances,Kettle,4,350,1400
+9,2025-06-19,Richards Bay,Electronics,Keyboard,3,450,1350
+10,2025-12-30,Richards Bay,Home Appliances,Microwave,3,1800,5400
+11,2025-05-11,Durban,Electronics,Monitor,1,2500,2500
+12,2025-11-25,Richards Bay,Electronics,Keyboard,5,450,2250
+13,2025-03-30,Empangeni,Electronics,Mouse,4,250,1000
+14,2025-09-22,Empangeni,Electronics,Mouse,2,250,500
+15,2025-12-06,Richards Bay,Home Appliances,Kettle,2,350,700
+16,2025-09-21,Richards Bay,Electronics,Monitor,4,2500,10000
+17,2025-02-19,Empangeni,Electronics,Keyboard,1,450,450
+18,2025-09-17,Empangeni,Home Appliances,Microwave,2,1800,3600
+19,2025-08-06,Empangeni,Home Appliances,Kettle,2,350,700
+20,2025-09-27,Richards Bay,Electronics,Mouse,4,250,1000
+21,2025-07-09,Durban,Home Appliances,Blender,4,650,2600
+22,2025-12-04,Richards Bay,Home Appliances,Blender,5,650,3250
+23,2025-08-05,Durban,Home Appliances,Kettle,2,350,700
+24,2025-01-15,Durban,Electronics,Laptop,5,8000,40000
+25,2025-11-23,Durban,Electronics,Laptop,1,8000,8000
+26,2025-05-16,Richards Bay,Home Appliances,Blender,1,650,650
+27,2025-03-22,Richards Bay,Electronics,Keyboard,3,450,1350
+28,2025-09-18,Empangeni,Electronics,Keyboard,1,450,450
+29,2025-02-10,Richards Bay,Home Appliances,Toaster,2,400,800
+30,2025-02-02,Richards Bay,Electronics,Laptop,4,8000,32000
+31,2025-04-09,Empangeni,Home Appliances,Toaster,5,400,2000
+32,2025-08-15,Durban,Electronics,Keyboard,3,450,1350
+33,2025-09-14,Durban,Home Appliances,Toaster,3,400,1200
+34,2025-07-26,Richards Bay,Electronics,Mouse,3,250,750
+35,2025-06-28,Richards Bay,Electronics,Mouse,2,250,500
+36,2025-02-21,Durban,Home Appliances,Blender,1,650,650
+37,2025-08-10,Durban,Home Appliances,Blender,4,650,2600
+38,2025-05-23,Richards Bay,Home Appliances,Toaster,5,400,2000
+39,2025-01-13,Richards Bay,Home Appliances,Kettle,4,350,1400
+40,2025-03-27,Empangeni,Electronics,Keyboard,3,450,1350
+41,2025-03-03,Durban,Electronics,Mouse,5,250,1250
+42,2025-01-28,Empangeni,Home Appliances,Kettle,4,350,1400
+43,2025-05-08,Empangeni,Home Appliances,Microwave,3,1800,5400
+44,2025-08-19,Empangeni,Home Appliances,Toaster,4,400,1600
+45,2025-10-10,Empangeni,Electronics,Laptop,1,8000,8000
+46,2025-08-21,Richards Bay,Electronics,Laptop,4,8000,32000
+47,2025-05-17,Empangeni,Home Appliances,Toaster,3,400,1200
+48,2025-11-03,Empangeni,Home Appliances,Kettle,1,350,350
+49,2025-06-09,Durban,Electronics,Monitor,3,2500,7500
+50,2025-11-14,Durban,Electronics,Monitor,1,2500,2500
+51,2025-09-25,Empangeni,Electronics,Mouse,4,250,1000
+52,2025-04-23,Durban,Home Appliances,Toaster,2,400,800
+53,2025-07-06,Durban,Electronics,Laptop,1,8000,8000
+54,2025-08-08,Empangeni,Electronics,Mouse,2,250,500
+55,2025-08-12,Durban,Home Appliances,Toaster,5,400,2000
+56,2025-05-06,Empangeni,Electronics,Laptop,3,8000,24000
+57,2025-08-06,Empangeni,Home Appliances,Kettle,4,350,1400
+58,2025-07-22,Richards Bay,Home Appliances,Blender,4,650,2600
+59,2025-04-08,Empangeni,Electronics,Laptop,5,8000,40000
+60,2025-08-28,Durban,Home Appliances,Microwave,3,1800,5400
+61,2025-07-06,Empangeni,Electronics,Laptop,4,8000,32000
+62,2025-09-16,Richards Bay,Home Appliances,Blender,5,650,3250
+63,2025-12-12,Richards Bay,Electronics,Monitor,3,2500,7500
+64,2025-05-28,Richards Bay,Home Appliances,Toaster,3,400,1200
+65,2025-05-08,Richards Bay,Electronics,Monitor,1,2500,2500
+66,2025-09-24,Durban,Electronics,Mouse,1,250,250
+67,2025-05-31,Richards Bay,Electronics,Laptop,2,8000,16000
+68,2025-04-09,Richards Bay,Home Appliances,Microwave,2,1800,3600
+69,2025-04-22,Durban,Electronics,Monitor,2,2500,5000
+70,2025-01-02,Durban,Electronics,Monitor,4,2500,10000
+71,2025-02-06,Richards Bay,Home Appliances,Blender,4,650,2600
+72,2025-08-21,Richards Bay,Home Appliances,Toaster,1,400,400
+73,2025-06-01,Empangeni,Electronics,Keyboard,3,450,1350
+74,2025-04-26,Richards Bay,Home Appliances,Blender,1,650,650
+75,2025-04-14,Empangeni,Electronics,Laptop,4,8000,32000
+76,2025-04-09,Durban,Electronics,Keyboard,1,450,450
+77,2025-12-04,Empangeni,Home Appliances,Kettle,2,350,700
+78,2025-07-27,Durban,Home Appliances,Microwave,3,1800,5400
+79,2025-06-10,Durban,Electronics,Laptop,4,8000,32000
+80,2025-10-31,Richards Bay,Home Appliances,Microwave,5,1800,9000
+81,2025-05-08,Durban,Electronics,Keyboard,1,450,450
+82,2025-01-22,Empangeni,Home Appliances,Blender,4,650,2600
+83,2025-02-20,Empangeni,Home Appliances,Microwave,5,1800,9000
+84,2025-01-27,Empangeni,Home Appliances,Blender,3,650,1950
+85,2025-10-11,Richards Bay,Home Appliances,Kettle,1,350,350
+86,2025-11-13,Richards Bay,Home Appliances,Blender,1,650,650
+87,2025-07-11,Durban,Electronics,Monitor,3,2500,7500
+88,2025-06-21,Empangeni,Home Appliances,Blender,1,650,650
+89,2025-01-06,Richards Bay,Home Appliances,Kettle,5,350,1750
+90,2025-02-06,Durban,Electronics,Monitor,1,2500,2500
+91,2025-04-05,Richards Bay,Electronics,Laptop,5,8000,40000
+92,2025-04-26,Richards Bay,Electronics,Monitor,1,2500,2500
+93,2025-06-10,Richards Bay,Home Appliances,Kettle,5,350,1750
+94,2025-10-08,Empangeni,Home Appliances,Blender,2,650,1300
+95,2025-11-19,Empangeni,Home Appliances,Toaster,2,400,800
+96,2025-10-15,Richards Bay,Home Appliances,Blender,2,650,1300
+97,2025-05-07,Richards Bay,Home Appliances,Microwave,2,1800,3600
+98,2025-09-30,Durban,Electronics,Mouse,2,250,500
+99,2025-09-03,Richards Bay,Electronics,Laptop,3,8000,24000
+100,2025-09-04,Empangeni,Home Appliances,Kettle,2,350,700
+101,2025-01-13,Empangeni,Electronics,Keyboard,2,450,900
+102,2025-02-05,Durban,Home Appliances,Toaster,1,400,400
+103,2025-09-21,Empangeni,Electronics,Monitor,1,2500,2500
+104,2025-05-23,Empangeni,Home Appliances,Blender,4,650,2600
+105,2025-06-02,Empangeni,Electronics,Mouse,3,250,750
+106,2025-05-30,Empangeni,Home Appliances,Toaster,5,400,2000
+107,2025-06-29,Empangeni,Electronics,Mouse,1,250,250
+108,2025-04-11,Durban,Home Appliances,Microwave,3,1800,5400
+109,2025-03-01,Durban,Home Appliances,Blender,5,650,3250
+110,2025-09-19,Durban,Home Appliances,Toaster,4,400,1600
+111,2025-12-16,Richards Bay,Home Appliances,Blender,4,650,2600
+112,2025-05-24,Durban,Electronics,Keyboard,4,450,1800
+113,2025-04-16,Empangeni,Electronics,Mouse,4,250,1000
+114,2025-04-30,Richards Bay,Electronics,Keyboard,1,450,450
+115,2025-02-27,Richards Bay,Electronics,Keyboard,4,450,1800
+116,2025-04-27,Empangeni,Electronics,Mouse,5,250,1250
+117,2025-05-09,Empangeni,Home Appliances,Toaster,1,400,400
+118,2025-08-27,Empangeni,Electronics,Mouse,1,250,250
+119,2025-08-25,Durban,Home Appliances,Blender,1,650,650
+120,2025-07-11,Richards Bay,Electronics,Laptop,5,8000,40000
+121,2025-09-04,Richards Bay,Home Appliances,Kettle,5,350,1750
+122,2025-05-24,Richards Bay,Electronics,Monitor,2,2500,5000
+123,2025-10-12,Empangeni,Home Appliances,Kettle,1,350,350
+124,2025-02-16,Durban,Electronics,Monitor,5,2500,12500
+125,2025-07-23,Empangeni,Home Appliances,Microwave,4,1800,7200
+126,2025-02-08,Durban,Electronics,Mouse,5,250,1250
+127,2025-01-23,Empangeni,Home Appliances,Microwave,5,1800,9000
+128,2025-04-10,Empangeni,Electronics,Mouse,5,250,1250
+129,2025-09-07,Richards Bay,Electronics,Monitor,2,2500,5000
+130,2025-11-21,Durban,Electronics,Mouse,1,250,250
+131,2025-06-09,Richards Bay,Electronics,Monitor,2,2500,5000
+132,2025-06-27,Richards Bay,Electronics,Monitor,4,2500,10000
+133,2025-06-28,Richards Bay,Electronics,Monitor,1,2500,2500
+134,2025-11-19,Durban,Home Appliances,Kettle,4,350,1400
+135,2025-02-12,Durban,Electronics,Laptop,2,8000,16000
+136,2025-04-05,Empangeni,Home Appliances,Kettle,4,350,1400
+137,2025-08-30,Richards Bay,Electronics,Mouse,5,250,1250
+138,2025-03-31,Durban,Home Appliances,Toaster,1,400,400
+139,2025-03-31,Empangeni,Electronics,Mouse,2,250,500
+140,2025-04-15,Richards Bay,Electronics,Mouse,3,250,750
+141,2025-04-24,Durban,Electronics,Monitor,2,2500,5000
+142,2025-08-05,Durban,Electronics,Keyboard,5,450,2250
+143,2025-06-13,Empangeni,Home Appliances,Kettle,1,350,350
+144,2025-07-11,Richards Bay,Home Appliances,Kettle,1,350,350
+145,2025-02-05,Empangeni,Electronics,Laptop,3,8000,24000
+146,2025-09-25,Durban,Electronics,Laptop,5,8000,40000
+147,2025-10-06,Durban,Home Appliances,Toaster,5,400,2000
+148,2025-10-13,Durban,Electronics,Keyboard,1,450,450
+149,2025-08-05,Empangeni,Electronics,Laptop,4,8000,32000
+150,2025-01-19,Durban,Home Appliances,Kettle,3,350,1050
+151,2025-08-21,Richards Bay,Electronics,Monitor,4,2500,10000
+152,2025-10-11,Empangeni,Electronics,Monitor,1,2500,2500
+153,2025-12-05,Empangeni,Home Appliances,Toaster,4,400,1600
+154,2025-03-10,Richards Bay,Home Appliances,Toaster,5,400,2000
+155,2025-02-22,Richards Bay,Electronics,Monitor,1,2500,2500
+156,2025-02-08,Durban,Home Appliances,Blender,1,650,650
+157,2025-07-05,Richards Bay,Home Appliances,Kettle,2,350,700
+158,2025-05-13,Richards Bay,Home Appliances,Microwave,2,1800,3600
+159,2025-08-23,Richards Bay,Home Appliances,Toaster,5,400,2000
+160,2025-01-09,Empangeni,Electronics,Mouse,4,250,1000
+161,2025-09-10,Empangeni,Electronics,Mouse,4,250,1000
+162,2025-06-17,Empangeni,Home Appliances,Toaster,5,400,2000
+163,2025-10-10,Empangeni,Electronics,Laptop,2,8000,16000
+164,2025-01-29,Durban,Electronics,Mouse,5,250,1250
+165,2025-05-16,Durban,Home Appliances,Microwave,3,1800,5400
+166,2025-05-25,Richards Bay,Electronics,Laptop,4,8000,32000
+167,2025-10-28,Empangeni,Home Appliances,Toaster,1,400,400
+168,2025-12-30,Empangeni,Electronics,Monitor,3,2500,7500
+169,2025-07-21,Empangeni,Home Appliances,Toaster,3,400,1200
+170,2025-06-22,Durban,Electronics,Keyboard,3,450,1350
+171,2025-05-06,Empangeni,Electronics,Mouse,4,250,1000
+172,2025-11-13,Richards Bay,Electronics,Monitor,4,2500,10000
+173,2025-12-14,Empangeni,Electronics,Laptop,1,8000,8000
+174,2025-11-08,Durban,Electronics,Laptop,4,8000,32000
+175,2025-05-14,Empangeni,Home Appliances,Microwave,5,1800,9000
+176,2025-06-09,Durban,Electronics,Monitor,5,2500,12500
+177,2025-03-21,Empangeni,Home Appliances,Kettle,5,350,1750
+178,2025-09-09,Durban,Home Appliances,Kettle,3,350,1050
+179,2025-05-27,Durban,Electronics,Monitor,3,2500,7500
+180,2025-11-01,Empangeni,Electronics,Mouse,1,250,250
+181,2025-02-23,Empangeni,Home Appliances,Toaster,1,400,400
+182,2025-01-12,Empangeni,Electronics,Keyboard,1,450,450
+183,2025-06-05,Durban,Home Appliances,Blender,4,650,2600
+184,2025-12-14,Empangeni,Home Appliances,Blender,2,650,1300
+185,2025-11-12,Empangeni,Home Appliances,Blender,2,650,1300
+186,2025-12-23,Durban,Electronics,Monitor,4,2500,10000
+187,2025-05-25,Durban,Electronics,Monitor,3,2500,7500
+188,2025-07-31,Durban,Electronics,Laptop,5,8000,40000
+189,2025-02-15,Richards Bay,Electronics,Monitor,5,2500,12500
+190,2025-09-13,Durban,Home Appliances,Kettle,2,350,700
+191,2025-01-10,Empangeni,Home Appliances,Toaster,1,400,400
+192,2025-12-31,Durban,Electronics,Mouse,3,250,750
+193,2025-03-06,Empangeni,Home Appliances,Toaster,1,400,400
+194,2025-09-24,Durban,Home Appliances,Blender,1,650,650
+195,2025-12-08,Richards Bay,Electronics,Mouse,1,250,250
+196,2025-04-08,Durban,Electronics,Keyboard,1,450,450
+197,2025-11-07,Empangeni,Electronics,Keyboard,1,450,450
+198,2025-07-16,Richards Bay,Electronics,Monitor,1,2500,2500
+199,2025-01-23,Durban,Home Appliances,Kettle,3,350,1050
+200,2025-07-21,Empangeni,Home Appliances,Kettle,5,350,1750
+201,2025-03-26,Empangeni,Electronics,Keyboard,1,450,450
+202,2025-02-20,Durban,Electronics,Laptop,1,8000,8000
+203,2025-10-15,Empangeni,Home Appliances,Kettle,4,350,1400
+204,2025-09-07,Empangeni,Electronics,Monitor,2,2500,5000
+205,2025-11-02,Durban,Home Appliances,Microwave,3,1800,5400
+206,2025-08-10,Richards Bay,Home Appliances,Microwave,4,1800,7200
+207,2025-04-22,Richards Bay,Electronics,Laptop,1,8000,8000
+208,2025-12-07,Empangeni,Home Appliances,Toaster,5,400,2000
+209,2025-04-13,Empangeni,Electronics,Mouse,3,250,750
+210,2025-08-14,Empangeni,Home Appliances,Blender,4,650,2600
+211,2025-12-04,Empangeni,Electronics,Mouse,2,250,500
+212,2025-11-04,Durban,Home Appliances,Toaster,3,400,1200
+213,2025-12-01,Empangeni,Home Appliances,Microwave,1,1800,1800
+214,2025-02-20,Durban,Home Appliances,Toaster,2,400,800
+215,2025-05-18,Durban,Home Appliances,Kettle,5,350,1750
+216,2025-12-06,Durban,Electronics,Mouse,1,250,250
+217,2025-07-24,Empangeni,Electronics,Mouse,5,250,1250
+218,2025-08-28,Richards Bay,Electronics,Keyboard,3,450,1350
+219,2025-05-31,Richards Bay,Electronics,Keyboard,1,450,450
+220,2025-01-08,Durban,Home Appliances,Blender,3,650,1950
+221,2025-06-04,Durban,Electronics,Keyboard,3,450,1350
+222,2025-03-02,Empangeni,Home Appliances,Blender,2,650,1300
+223,2025-10-04,Durban,Electronics,Keyboard,3,450,1350
+224,2025-06-19,Durban,Electronics,Mouse,4,250,1000
+225,2025-11-22,Durban,Home Appliances,Microwave,5,1800,9000
+226,2025-01-12,Empangeni,Home Appliances,Kettle,1,350,350
+227,2025-03-19,Empangeni,Home Appliances,Microwave,2,1800,3600
+228,2025-03-14,Empangeni,Home Appliances,Kettle,3,350,1050
+229,2025-08-02,Richards Bay,Electronics,Laptop,1,8000,8000
+230,2025-11-15,Durban,Home Appliances,Blender,3,650,1950
+231,2025-10-19,Durban,Electronics,Laptop,2,8000,16000
+232,2025-12-21,Durban,Home Appliances,Blender,1,650,650
+233,2025-01-28,Richards Bay,Electronics,Monitor,2,2500,5000
+234,2025-12-31,Empangeni,Home Appliances,Microwave,2,1800,3600
+235,2025-11-08,Richards Bay,Home Appliances,Microwave,3,1800,5400
+236,2025-04-21,Richards Bay,Home Appliances,Toaster,3,400,1200
+237,2025-08-27,Durban,Home Appliances,Microwave,3,1800,5400
+238,2025-10-21,Richards Bay,Electronics,Mouse,2,250,500
+239,2025-04-29,Durban,Electronics,Keyboard,1,450,450
+240,2025-02-08,Durban,Electronics,Monitor,2,2500,5000
+241,2025-05-06,Durban,Electronics,Laptop,2,8000,16000
+242,2025-07-31,Durban,Electronics,Laptop,5,8000,40000
+243,2025-03-08,Durban,Electronics,Monitor,2,2500,5000
+244,2025-04-21,Richards Bay,Home Appliances,Kettle,2,350,700
+245,2025-04-21,Durban,Home Appliances,Microwave,2,1800,3600
+246,2025-02-11,Durban,Electronics,Monitor,3,2500,7500
+247,2025-10-09,Empangeni,Home Appliances,Kettle,4,350,1400
+248,2025-12-31,Empangeni,Electronics,Keyboard,3,450,1350
+249,2025-10-16,Durban,Home Appliances,Kettle,1,350,350
+250,2025-07-17,Empangeni,Home Appliances,Microwave,5,1800,9000
+251,2025-12-16,Richards Bay,Home Appliances,Toaster,4,400,1600
+252,2025-09-04,Richards Bay,Home Appliances,Microwave,1,1800,1800
+253,2025-02-05,Richards Bay,Electronics,Keyboard,5,450,2250
+254,2025-08-08,Richards Bay,Home Appliances,Microwave,2,1800,3600
+255,2025-04-04,Empangeni,Electronics,Monitor,1,2500,2500
+256,2025-07-13,Richards Bay,Electronics,Keyboard,1,450,450
+257,2025-06-22,Durban,Electronics,Keyboard,2,450,900
+258,2025-04-28,Richards Bay,Home Appliances,Microwave,2,1800,3600
+259,2025-01-20,Durban,Electronics,Monitor,1,2500,2500
+260,2025-03-31,Empangeni,Electronics,Monitor,1,2500,2500
+261,2025-05-19,Richards Bay,Home Appliances,Blender,5,650,3250
+262,2025-09-16,Durban,Electronics,Monitor,5,2500,12500
+263,2025-01-10,Durban,Home Appliances,Microwave,2,1800,3600
+264,2025-06-21,Empangeni,Home Appliances,Toaster,2,400,800
+265,2025-03-25,Durban,Home Appliances,Kettle,2,350,700
+266,2025-11-25,Durban,Home Appliances,Toaster,5,400,2000
+267,2025-02-07,Richards Bay,Electronics,Laptop,3,8000,24000
+268,2025-03-10,Empangeni,Electronics,Keyboard,1,450,450
+269,2025-11-30,Durban,Electronics,Monitor,4,2500,10000
+270,2025-05-17,Empangeni,Home Appliances,Blender,3,650,1950
+271,2025-02-04,Durban,Electronics,Monitor,3,2500,7500
+272,2025-11-16,Durban,Home Appliances,Blender,4,650,2600
+273,2025-12-27,Durban,Home Appliances,Blender,3,650,1950
+274,2025-10-13,Richards Bay,Home Appliances,Microwave,4,1800,7200
+275,2025-01-05,Richards Bay,Home Appliances,Kettle,5,350,1750
+276,2025-03-03,Durban,Electronics,Keyboard,2,450,900
+277,2025-03-30,Empangeni,Home Appliances,Kettle,2,350,700
+278,2025-05-05,Empangeni,Home Appliances,Blender,3,650,1950
+279,2025-06-02,Durban,Electronics,Laptop,1,8000,8000
+280,2025-11-05,Richards Bay,Electronics,Laptop,2,8000,16000
+281,2025-07-17,Empangeni,Home Appliances,Toaster,3,400,1200
+282,2025-02-11,Richards Bay,Electronics,Keyboard,3,450,1350
+283,2025-10-16,Empangeni,Home Appliances,Toaster,5,400,2000
+284,2025-06-06,Empangeni,Home Appliances,Toaster,3,400,1200
+285,2025-10-16,Empangeni,Electronics,Laptop,1,8000,8000
+286,2025-01-10,Durban,Electronics,Monitor,2,2500,5000
+287,2025-12-19,Empangeni,Electronics,Keyboard,2,450,900
+288,2025-06-08,Richards Bay,Home Appliances,Microwave,5,1800,9000
+289,2025-08-04,Richards Bay,Electronics,Monitor,5,2500,12500
+290,2025-06-06,Richards Bay,Home Appliances,Kettle,5,350,1750
+291,2025-06-22,Empangeni,Electronics,Monitor,4,2500,10000
+292,2025-08-31,Empangeni,Electronics,Keyboard,3,450,1350
+293,2025-03-10,Richards Bay,Electronics,Keyboard,3,450,1350
+294,2025-12-26,Empangeni,Home Appliances,Microwave,2,1800,3600
+295,2025-10-29,Richards Bay,Home Appliances,Microwave,2,1800,3600
+296,2025-05-21,Empangeni,Electronics,Monitor,2,2500,5000
+297,2025-04-21,Richards Bay,Electronics,Mouse,1,250,250
+298,2025-12-22,Durban,Electronics,Monitor,4,2500,10000
+299,2025-11-24,Richards Bay,Home Appliances,Blender,5,650,3250
+300,2025-04-02,Richards Bay,Electronics,Mouse,1,250,250
+301,2025-02-20,Durban,Electronics,Mouse,1,250,250
+302,2025-08-02,Richards Bay,Home Appliances,Microwave,1,1800,1800
+303,2025-10-29,Durban,Home Appliances,Toaster,1,400,400
+304,2025-04-20,Empangeni,Home Appliances,Kettle,2,350,700
+305,2025-01-01,Richards Bay,Home Appliances,Toaster,1,400,400
+306,2025-05-29,Richards Bay,Home Appliances,Microwave,3,1800,5400
+307,2025-05-17,Empangeni,Electronics,Laptop,5,8000,40000
+308,2025-04-27,Empangeni,Electronics,Monitor,1,2500,2500
+309,2025-03-04,Durban,Electronics,Laptop,3,8000,24000
+310,2025-10-21,Empangeni,Electronics,Mouse,3,250,750
+311,2025-12-13,Durban,Home Appliances,Toaster,2,400,800
+312,2025-12-30,Richards Bay,Home Appliances,Blender,3,650,1950
+313,2025-06-29,Empangeni,Electronics,Keyboard,1,450,450
+314,2025-06-26,Durban,Home Appliances,Kettle,1,350,350
+315,2025-05-30,Empangeni,Home Appliances,Toaster,3,400,1200
+316,2025-02-18,Richards Bay,Electronics,Monitor,2,2500,5000
+317,2025-12-27,Durban,Electronics,Laptop,4,8000,32000
+318,2025-03-04,Durban,Electronics,Monitor,4,2500,10000
+319,2025-11-23,Durban,Home Appliances,Blender,1,650,650
+320,2025-08-03,Richards Bay,Home Appliances,Blender,5,650,3250
+321,2025-11-14,Empangeni,Electronics,Keyboard,3,450,1350
+322,2025-10-13,Richards Bay,Home Appliances,Kettle,1,350,350
+323,2025-03-19,Richards Bay,Electronics,Mouse,1,250,250
+324,2025-07-13,Empangeni,Home Appliances,Toaster,2,400,800
+325,2025-04-24,Empangeni,Electronics,Monitor,1,2500,2500
+326,2025-11-15,Durban,Home Appliances,Microwave,3,1800,5400
+327,2025-02-24,Richards Bay,Home Appliances,Blender,5,650,3250
+328,2025-06-11,Durban,Electronics,Keyboard,2,450,900
+329,2025-10-15,Empangeni,Home Appliances,Toaster,4,400,1600
+330,2025-01-08,Durban,Home Appliances,Toaster,5,400,2000
+331,2025-09-12,Durban,Electronics,Laptop,3,8000,24000
+332,2025-08-27,Durban,Home Appliances,Blender,1,650,650
+333,2025-04-07,Richards Bay,Electronics,Keyboard,3,450,1350
+334,2025-10-18,Empangeni,Home Appliances,Blender,2,650,1300
+335,2025-06-14,Empangeni,Home Appliances,Blender,3,650,1950
+336,2025-01-07,Empangeni,Home Appliances,Kettle,2,350,700
+337,2025-05-31,Durban,Home Appliances,Toaster,1,400,400
+338,2025-02-05,Durban,Electronics,Keyboard,5,450,2250
+339,2025-01-02,Durban,Electronics,Monitor,2,2500,5000
+340,2025-01-11,Empangeni,Home Appliances,Toaster,5,400,2000
+341,2025-07-14,Richards Bay,Home Appliances,Toaster,2,400,800
+342,2025-01-20,Durban,Home Appliances,Toaster,4,400,1600
+343,2025-08-14,Durban,Home Appliances,Kettle,1,350,350
+344,2025-12-08,Durban,Electronics,Monitor,3,2500,7500
+345,2025-08-03,Durban,Electronics,Mouse,3,250,750
+346,2025-07-28,Empangeni,Electronics,Mouse,3,250,750
+347,2025-08-25,Durban,Electronics,Laptop,2,8000,16000
+348,2025-09-03,Empangeni,Home Appliances,Toaster,1,400,400
+349,2025-06-03,Empangeni,Electronics,Keyboard,4,450,1800
+350,2025-04-08,Richards Bay,Home Appliances,Kettle,5,350,1750
+351,2025-11-22,Empangeni,Home Appliances,Kettle,3,350,1050
+352,2025-02-11,Durban,Home Appliances,Blender,5,650,3250
+353,2025-01-17,Durban,Home Appliances,Microwave,2,1800,3600
+354,2025-03-17,Richards Bay,Electronics,Laptop,2,8000,16000
+355,2025-12-08,Durban,Home Appliances,Kettle,2,350,700
+356,2025-10-14,Empangeni,Electronics,Keyboard,1,450,450
+357,2025-09-25,Durban,Electronics,Keyboard,2,450,900
+358,2025-06-22,Durban,Electronics,Laptop,5,8000,40000
+359,2025-07-09,Empangeni,Electronics,Mouse,5,250,1250
+360,2025-11-06,Richards Bay,Home Appliances,Microwave,2,1800,3600
+361,2025-06-30,Richards Bay,Electronics,Laptop,3,8000,24000
+362,2025-05-29,Richards Bay,Electronics,Mouse,5,250,1250
+363,2025-06-13,Durban,Home Appliances,Blender,3,650,1950
+364,2025-11-06,Empangeni,Electronics,Keyboard,3,450,1350
+365,2025-11-08,Durban,Home Appliances,Toaster,5,400,2000
+366,2025-08-27,Richards Bay,Electronics,Mouse,4,250,1000
+367,2025-12-03,Empangeni,Electronics,Keyboard,4,450,1800
+368,2025-07-20,Empangeni,Electronics,Keyboard,5,450,2250
+369,2025-03-14,Durban,Electronics,Mouse,5,250,1250
+370,2025-05-09,Durban,Home Appliances,Blender,1,650,650
+371,2025-04-14,Empangeni,Home Appliances,Kettle,3,350,1050
+372,2025-05-11,Empangeni,Electronics,Laptop,3,8000,24000
+373,2025-06-21,Richards Bay,Home Appliances,Kettle,4,350,1400
+374,2025-01-12,Richards Bay,Home Appliances,Microwave,2,1800,3600
+375,2025-11-01,Durban,Home Appliances,Kettle,4,350,1400
+376,2025-02-26,Richards Bay,Electronics,Laptop,2,8000,16000
+377,2025-11-14,Richards Bay,Electronics,Laptop,4,8000,32000
+378,2025-03-22,Richards Bay,Home Appliances,Blender,5,650,3250
+379,2025-03-30,Richards Bay,Home Appliances,Kettle,1,350,350
+380,2025-12-31,Empangeni,Electronics,Keyboard,2,450,900
+381,2025-01-16,Richards Bay,Home Appliances,Toaster,2,400,800
+382,2025-03-27,Empangeni,Electronics,Laptop,2,8000,16000
+383,2025-01-07,Durban,Home Appliances,Toaster,5,400,2000
+384,2025-11-11,Richards Bay,Electronics,Keyboard,2,450,900
+385,2025-08-11,Empangeni,Home Appliances,Kettle,2,350,700
+386,2025-04-13,Durban,Electronics,Monitor,3,2500,7500
+387,2025-04-18,Durban,Home Appliances,Microwave,3,1800,5400
+388,2025-10-20,Richards Bay,Electronics,Mouse,3,250,750
+389,2025-07-02,Richards Bay,Home Appliances,Blender,2,650,1300
+390,2025-01-04,Durban,Electronics,Monitor,1,2500,2500
+391,2025-07-29,Durban,Home Appliances,Microwave,1,1800,1800
+392,2025-04-18,Empangeni,Home Appliances,Blender,5,650,3250
+393,2025-06-19,Empangeni,Electronics,Mouse,3,250,750
+394,2025-09-04,Durban,Home Appliances,Microwave,3,1800,5400
+395,2025-04-06,Richards Bay,Home Appliances,Kettle,2,350,700
+396,2025-01-29,Empangeni,Electronics,Keyboard,4,450,1800
+397,2025-11-14,Durban,Electronics,Laptop,5,8000,40000
+398,2025-09-29,Richards Bay,Electronics,Monitor,1,2500,2500
+399,2025-12-25,Durban,Electronics,Laptop,2,8000,16000
+400,2025-01-03,Durban,Electronics,Laptop,1,8000,8000
+401,2025-11-20,Empangeni,Home Appliances,Microwave,2,1800,3600
+402,2025-06-02,Durban,Home Appliances,Microwave,5,1800,9000
+403,2025-11-01,Durban,Home Appliances,Kettle,1,350,350
+404,2025-05-20,Richards Bay,Home Appliances,Blender,4,650,2600
+405,2025-03-02,Durban,Electronics,Mouse,5,250,1250
+406,2025-07-17,Richards Bay,Electronics,Keyboard,4,450,1800
+407,2025-03-03,Durban,Home Appliances,Blender,3,650,1950
+408,2025-07-18,Richards Bay,Electronics,Mouse,1,250,250
+409,2025-12-15,Richards Bay,Home Appliances,Blender,4,650,2600
+410,2025-08-31,Durban,Home Appliances,Microwave,5,1800,9000
+411,2025-04-17,Empangeni,Home Appliances,Microwave,2,1800,3600
+412,2025-08-29,Empangeni,Electronics,Laptop,2,8000,16000
+413,2025-09-18,Empangeni,Electronics,Keyboard,5,450,2250
+414,2025-01-09,Richards Bay,Home Appliances,Toaster,1,400,400
+415,2025-08-29,Durban,Electronics,Monitor,2,2500,5000
+416,2025-06-27,Empangeni,Electronics,Keyboard,2,450,900
+417,2025-08-04,Richards Bay,Home Appliances,Microwave,1,1800,1800
+418,2025-09-26,Durban,Home Appliances,Blender,3,650,1950
+419,2025-11-25,Empangeni,Home Appliances,Toaster,1,400,400
+420,2025-09-24,Durban,Home Appliances,Kettle,2,350,700
+421,2025-05-03,Durban,Home Appliances,Blender,3,650,1950
+422,2025-08-14,Empangeni,Electronics,Laptop,3,8000,24000
+423,2025-09-18,Richards Bay,Electronics,Laptop,1,8000,8000
+424,2025-05-04,Richards Bay,Electronics,Keyboard,2,450,900
+425,2025-06-25,Empangeni,Home Appliances,Microwave,3,1800,5400
+426,2025-11-12,Durban,Electronics,Mouse,5,250,1250
+427,2025-03-22,Empangeni,Electronics,Monitor,5,2500,12500
+428,2025-08-12,Empangeni,Home Appliances,Blender,5,650,3250
+429,2025-07-05,Richards Bay,Home Appliances,Kettle,3,350,1050
+430,2025-02-09,Richards Bay,Home Appliances,Blender,2,650,1300
+431,2025-10-16,Empangeni,Home Appliances,Kettle,5,350,1750
+432,2025-12-02,Durban,Home Appliances,Blender,3,650,1950
+433,2025-10-31,Durban,Electronics,Keyboard,3,450,1350
+434,2025-02-14,Durban,Home Appliances,Kettle,3,350,1050
+435,2025-12-22,Richards Bay,Home Appliances,Kettle,2,350,700
+436,2025-01-07,Durban,Electronics,Keyboard,4,450,1800
+437,2025-11-10,Durban,Electronics,Keyboard,5,450,2250
+438,2025-06-09,Richards Bay,Electronics,Keyboard,2,450,900
+439,2025-12-22,Empangeni,Home Appliances,Kettle,2,350,700
+440,2025-01-12,Richards Bay,Home Appliances,Microwave,5,1800,9000
+441,2025-02-15,Richards Bay,Electronics,Mouse,5,250,1250
+442,2025-01-17,Richards Bay,Electronics,Laptop,1,8000,8000
+443,2025-12-10,Durban,Electronics,Mouse,4,250,1000
+444,2025-03-15,Durban,Electronics,Keyboard,3,450,1350
+445,2025-11-15,Richards Bay,Home Appliances,Blender,2,650,1300
+446,2025-10-05,Empangeni,Home Appliances,Microwave,5,1800,9000
+447,2025-07-11,Durban,Electronics,Monitor,3,2500,7500
+448,2025-07-12,Empangeni,Electronics,Monitor,1,2500,2500
+449,2025-07-29,Empangeni,Electronics,Mouse,3,250,750
+450,2025-07-23,Richards Bay,Home Appliances,Microwave,5,1800,9000
+451,2025-01-07,Durban,Electronics,Keyboard,4,450,1800
+452,2025-05-14,Richards Bay,Electronics,Keyboard,1,450,450
+453,2025-02-27,Richards Bay,Home Appliances,Toaster,3,400,1200
+454,2025-08-14,Durban,Electronics,Mouse,2,250,500
+455,2025-04-09,Durban,Electronics,Monitor,1,2500,2500
+456,2025-06-06,Richards Bay,Electronics,Laptop,5,8000,40000
+457,2025-06-24,Empangeni,Electronics,Monitor,2,2500,5000
+458,2025-01-27,Richards Bay,Electronics,Monitor,3,2500,7500
+459,2025-04-02,Durban,Electronics,Laptop,4,8000,32000
+460,2025-03-25,Empangeni,Home Appliances,Kettle,5,350,1750
+461,2025-09-14,Empangeni,Electronics,Keyboard,1,450,450
+462,2025-06-12,Durban,Electronics,Monitor,2,2500,5000
+463,2025-10-01,Richards Bay,Electronics,Laptop,4,8000,32000
+464,2025-03-13,Empangeni,Electronics,Monitor,3,2500,7500
+465,2025-04-03,Durban,Electronics,Laptop,1,8000,8000
+466,2025-06-23,Empangeni,Home Appliances,Blender,3,650,1950
+467,2025-12-15,Durban,Electronics,Monitor,3,2500,7500
+468,2025-02-15,Richards Bay,Home Appliances,Blender,4,650,2600
+469,2025-08-24,Durban,Electronics,Laptop,1,8000,8000
+470,2025-11-15,Empangeni,Home Appliances,Microwave,1,1800,1800
+471,2025-04-27,Empangeni,Home Appliances,Microwave,5,1800,9000
+472,2025-03-05,Durban,Home Appliances,Blender,3,650,1950
+473,2025-10-01,Empangeni,Electronics,Laptop,5,8000,40000
+474,2025-04-05,Empangeni,Home Appliances,Blender,2,650,1300
+475,2025-10-28,Durban,Home Appliances,Blender,3,650,1950
+476,2025-04-12,Durban,Electronics,Laptop,4,8000,32000
+477,2025-08-02,Richards Bay,Home Appliances,Blender,3,650,1950
+478,2025-03-17,Durban,Home Appliances,Blender,1,650,650
+479,2025-05-28,Durban,Home Appliances,Microwave,4,1800,7200
+480,2025-12-19,Empangeni,Electronics,Mouse,2,250,500
+481,2025-08-21,Durban,Electronics,Laptop,1,8000,8000
+482,2025-03-18,Empangeni,Home Appliances,Microwave,1,1800,1800
+483,2025-06-15,Richards Bay,Home Appliances,Microwave,2,1800,3600
+484,2025-05-23,Empangeni,Electronics,Mouse,2,250,500
+485,2025-11-01,Richards Bay,Electronics,Mouse,4,250,1000
+486,2025-05-03,Empangeni,Home Appliances,Kettle,3,350,1050
+487,2025-12-25,Richards Bay,Electronics,Laptop,1,8000,8000
+488,2025-07-23,Empangeni,Home Appliances,Blender,1,650,650
+489,2025-11-14,Richards Bay,Electronics,Monitor,4,2500,10000
+490,2025-03-25,Empangeni,Electronics,Keyboard,3,450,1350
+491,2025-01-03,Richards Bay,Electronics,Mouse,2,250,500
+492,2025-12-28,Empangeni,Electronics,Laptop,4,8000,32000
+493,2025-01-12,Richards Bay,Electronics,Keyboard,2,450,900
+494,2025-01-25,Durban,Electronics,Monitor,5,2500,12500
+495,2025-05-27,Richards Bay,Electronics,Keyboard,2,450,900
+496,2025-06-22,Durban,Home Appliances,Microwave,4,1800,7200
+497,2025-07-02,Richards Bay,Home Appliances,Toaster,5,400,2000
+498,2025-07-30,Empangeni,Electronics,Monitor,2,2500,5000
+499,2025-02-28,Richards Bay,Home Appliances,Kettle,1,350,350
+500,2025-08-31,Richards Bay,Electronics,Monitor,2,2500,5000
+501,2025-07-26,Durban,Home Appliances,Kettle,5,350,1750
+502,2025-11-01,Empangeni,Home Appliances,Toaster,4,400,1600
+503,2025-01-24,Durban,Home Appliances,Kettle,2,350,700
+504,2025-12-30,Empangeni,Electronics,Monitor,4,2500,10000
+505,2025-06-01,Empangeni,Electronics,Monitor,4,2500,10000
+506,2025-04-06,Durban,Electronics,Laptop,3,8000,24000
+507,2025-04-27,Empangeni,Electronics,Monitor,2,2500,5000
+508,2025-03-07,Richards Bay,Home Appliances,Blender,4,650,2600
+509,2025-09-19,Richards Bay,Electronics,Mouse,4,250,1000
+510,2025-07-05,Empangeni,Electronics,Mouse,3,250,750
+511,2025-05-11,Durban,Home Appliances,Kettle,4,350,1400
+512,2025-08-13,Richards Bay,Electronics,Mouse,5,250,1250
+513,2025-08-28,Empangeni,Electronics,Mouse,4,250,1000
+514,2025-01-14,Empangeni,Home Appliances,Toaster,2,400,800
+515,2025-11-21,Empangeni,Electronics,Mouse,5,250,1250
+516,2025-11-14,Empangeni,Home Appliances,Kettle,1,350,350
+517,2025-04-21,Empangeni,Electronics,Monitor,5,2500,12500
+518,2025-03-25,Empangeni,Home Appliances,Blender,1,650,650
+519,2025-12-11,Durban,Home Appliances,Toaster,1,400,400
+520,2025-06-12,Durban,Electronics,Monitor,2,2500,5000
+521,2025-06-13,Durban,Home Appliances,Kettle,1,350,350
+522,2025-01-10,Richards Bay,Home Appliances,Toaster,3,400,1200
+523,2025-04-03,Empangeni,Home Appliances,Microwave,2,1800,3600
+524,2025-09-14,Durban,Electronics,Monitor,1,2500,2500
+525,2025-01-01,Durban,Electronics,Monitor,3,2500,7500
+526,2025-10-11,Durban,Home Appliances,Blender,4,650,2600
+527,2025-06-24,Durban,Electronics,Keyboard,5,450,2250
+528,2025-11-01,Durban,Electronics,Monitor,5,2500,12500
+529,2025-11-08,Richards Bay,Home Appliances,Blender,4,650,2600
+530,2025-09-08,Durban,Home Appliances,Toaster,4,400,1600
+531,2025-11-30,Empangeni,Electronics,Monitor,2,2500,5000
+532,2025-01-20,Empangeni,Electronics,Laptop,5,8000,40000
+533,2025-04-29,Richards Bay,Home Appliances,Kettle,1,350,350
+534,2025-09-02,Richards Bay,Home Appliances,Microwave,5,1800,9000
+535,2025-06-28,Empangeni,Home Appliances,Kettle,1,350,350
+536,2025-10-03,Durban,Electronics,Monitor,2,2500,5000
+537,2025-10-26,Empangeni,Electronics,Mouse,3,250,750
+538,2025-11-02,Durban,Electronics,Mouse,1,250,250
+539,2025-06-27,Richards Bay,Electronics,Laptop,3,8000,24000
+540,2025-05-31,Empangeni,Electronics,Monitor,4,2500,10000
+541,2025-12-02,Empangeni,Home Appliances,Kettle,4,350,1400
+542,2025-01-08,Empangeni,Electronics,Mouse,4,250,1000
+543,2025-09-21,Durban,Home Appliances,Kettle,1,350,350
+544,2025-03-27,Richards Bay,Home Appliances,Blender,5,650,3250
+545,2025-11-07,Richards Bay,Electronics,Mouse,1,250,250
+546,2025-04-24,Empangeni,Electronics,Mouse,3,250,750
+547,2025-05-16,Richards Bay,Electronics,Laptop,2,8000,16000
+548,2025-03-17,Richards Bay,Home Appliances,Blender,1,650,650
+549,2025-10-29,Durban,Home Appliances,Blender,1,650,650
+550,2025-10-14,Empangeni,Electronics,Laptop,3,8000,24000
+551,2025-12-27,Empangeni,Home Appliances,Kettle,5,350,1750
+552,2025-07-11,Empangeni,Home Appliances,Microwave,4,1800,7200
+553,2025-06-10,Durban,Home Appliances,Toaster,1,400,400
+554,2025-03-14,Durban,Electronics,Laptop,5,8000,40000
+555,2025-11-20,Empangeni,Home Appliances,Kettle,1,350,350
+556,2025-04-12,Richards Bay,Home Appliances,Kettle,4,350,1400
+557,2025-03-23,Durban,Home Appliances,Microwave,2,1800,3600
+558,2025-12-31,Richards Bay,Electronics,Laptop,3,8000,24000
+559,2025-08-01,Richards Bay,Electronics,Laptop,1,8000,8000
+560,2025-07-18,Richards Bay,Electronics,Laptop,4,8000,32000
+561,2025-11-12,Durban,Home Appliances,Kettle,3,350,1050
+562,2025-11-01,Durban,Electronics,Laptop,1,8000,8000
+563,2025-04-12,Empangeni,Electronics,Keyboard,4,450,1800
+564,2025-04-20,Empangeni,Electronics,Keyboard,3,450,1350
+565,2025-09-22,Richards Bay,Electronics,Mouse,2,250,500
+566,2025-11-24,Empangeni,Home Appliances,Kettle,2,350,700
+567,2025-04-27,Durban,Home Appliances,Microwave,4,1800,7200
+568,2025-01-12,Durban,Electronics,Mouse,1,250,250
+569,2025-10-27,Richards Bay,Electronics,Mouse,5,250,1250
+570,2025-12-30,Richards Bay,Electronics,Keyboard,2,450,900
+571,2025-01-21,Richards Bay,Electronics,Keyboard,5,450,2250
+572,2025-05-04,Richards Bay,Electronics,Keyboard,5,450,2250
+573,2025-07-22,Richards Bay,Electronics,Laptop,4,8000,32000
+574,2025-10-04,Durban,Home Appliances,Toaster,4,400,1600
+575,2025-10-17,Empangeni,Home Appliances,Microwave,3,1800,5400
+576,2025-02-21,Empangeni,Home Appliances,Kettle,4,350,1400
+577,2025-08-27,Richards Bay,Electronics,Keyboard,5,450,2250
+578,2025-06-07,Empangeni,Home Appliances,Blender,2,650,1300
+579,2025-03-18,Empangeni,Electronics,Mouse,1,250,250
+580,2025-09-20,Richards Bay,Electronics,Laptop,3,8000,24000
+581,2025-02-08,Durban,Electronics,Monitor,2,2500,5000
+582,2025-10-25,Empangeni,Home Appliances,Toaster,1,400,400
+583,2025-06-21,Durban,Home Appliances,Toaster,1,400,400
+584,2025-05-21,Richards Bay,Electronics,Mouse,3,250,750
+585,2025-08-02,Durban,Home Appliances,Microwave,5,1800,9000
+586,2025-09-28,Empangeni,Electronics,Mouse,1,250,250
+587,2025-05-01,Durban,Home Appliances,Blender,2,650,1300
+588,2025-06-03,Richards Bay,Electronics,Mouse,1,250,250
+589,2025-02-19,Richards Bay,Home Appliances,Kettle,4,350,1400
+590,2025-06-16,Empangeni,Electronics,Monitor,4,2500,10000
+591,2025-06-13,Empangeni,Electronics,Laptop,2,8000,16000
+592,2025-03-10,Richards Bay,Electronics,Laptop,2,8000,16000
+593,2025-04-18,Empangeni,Electronics,Laptop,3,8000,24000
+594,2025-05-30,Durban,Electronics,Laptop,5,8000,40000
+595,2025-06-09,Richards Bay,Home Appliances,Toaster,3,400,1200
+596,2025-03-19,Durban,Electronics,Mouse,1,250,250
+597,2025-09-11,Durban,Home Appliances,Kettle,1,350,350
+598,2025-09-20,Durban,Electronics,Mouse,3,250,750
+599,2025-02-11,Empangeni,Electronics,Mouse,3,250,750
+600,2025-08-29,Richards Bay,Home Appliances,Kettle,1,350,350
+601,2025-10-29,Richards Bay,Home Appliances,Toaster,4,400,1600
+602,2025-04-12,Empangeni,Electronics,Monitor,2,2500,5000
+603,2025-02-05,Durban,Home Appliances,Blender,5,650,3250
+604,2025-03-14,Durban,Electronics,Laptop,4,8000,32000
+605,2025-07-15,Durban,Electronics,Keyboard,1,450,450
+606,2025-05-10,Durban,Electronics,Laptop,4,8000,32000
+607,2025-06-09,Durban,Electronics,Monitor,3,2500,7500
+608,2025-03-08,Empangeni,Home Appliances,Blender,2,650,1300
+609,2025-02-27,Richards Bay,Electronics,Monitor,5,2500,12500
+610,2025-08-03,Empangeni,Home Appliances,Microwave,2,1800,3600
+611,2025-10-18,Empangeni,Home Appliances,Microwave,1,1800,1800
+612,2025-09-21,Empangeni,Home Appliances,Toaster,4,400,1600
+613,2025-02-05,Durban,Electronics,Monitor,2,2500,5000
+614,2025-10-14,Richards Bay,Home Appliances,Kettle,5,350,1750
+615,2025-06-07,Durban,Electronics,Laptop,2,8000,16000
+616,2025-05-25,Richards Bay,Home Appliances,Toaster,4,400,1600
+617,2025-10-06,Richards Bay,Home Appliances,Blender,5,650,3250
+618,2025-12-26,Durban,Home Appliances,Blender,5,650,3250
+619,2025-03-25,Empangeni,Electronics,Laptop,5,8000,40000
+620,2025-08-19,Durban,Home Appliances,Microwave,2,1800,3600
+621,2025-02-07,Empangeni,Home Appliances,Kettle,4,350,1400
+622,2025-05-31,Empangeni,Home Appliances,Kettle,4,350,1400
+623,2025-12-27,Durban,Home Appliances,Kettle,2,350,700
+624,2025-09-06,Durban,Electronics,Mouse,3,250,750
+625,2025-11-19,Empangeni,Electronics,Laptop,3,8000,24000
+626,2025-07-15,Empangeni,Home Appliances,Toaster,2,400,800
+627,2025-05-23,Empangeni,Home Appliances,Toaster,3,400,1200
+628,2025-09-01,Empangeni,Electronics,Monitor,5,2500,12500
+629,2025-02-11,Empangeni,Electronics,Monitor,1,2500,2500
+630,2025-10-18,Empangeni,Electronics,Mouse,5,250,1250
+631,2025-06-07,Empangeni,Home Appliances,Blender,2,650,1300
+632,2025-12-02,Richards Bay,Home Appliances,Microwave,3,1800,5400
+633,2025-06-12,Empangeni,Electronics,Monitor,1,2500,2500
+634,2025-07-25,Empangeni,Electronics,Keyboard,2,450,900
+635,2025-01-25,Empangeni,Home Appliances,Blender,2,650,1300
+636,2025-11-06,Durban,Electronics,Laptop,5,8000,40000
+637,2025-04-20,Empangeni,Electronics,Monitor,1,2500,2500
+638,2025-01-25,Durban,Home Appliances,Microwave,5,1800,9000
+639,2025-01-25,Richards Bay,Home Appliances,Kettle,2,350,700
+640,2025-01-12,Durban,Electronics,Monitor,5,2500,12500
+641,2025-05-26,Durban,Home Appliances,Toaster,4,400,1600
+642,2025-02-12,Empangeni,Electronics,Monitor,5,2500,12500
+643,2025-05-31,Richards Bay,Electronics,Mouse,4,250,1000
+644,2025-01-05,Richards Bay,Home Appliances,Toaster,3,400,1200
+645,2025-12-11,Empangeni,Electronics,Mouse,2,250,500
+646,2025-06-27,Durban,Home Appliances,Microwave,3,1800,5400
+647,2025-03-24,Durban,Home Appliances,Toaster,1,400,400
+648,2025-11-25,Empangeni,Electronics,Keyboard,5,450,2250
+649,2025-09-20,Durban,Home Appliances,Microwave,3,1800,5400
+650,2025-04-13,Durban,Electronics,Monitor,4,2500,10000
+651,2025-11-04,Durban,Home Appliances,Kettle,4,350,1400
+652,2025-05-04,Empangeni,Electronics,Monitor,4,2500,10000
+653,2025-03-04,Durban,Home Appliances,Toaster,2,400,800
+654,2025-01-07,Richards Bay,Electronics,Monitor,5,2500,12500
+655,2025-03-27,Durban,Electronics,Monitor,5,2500,12500
+656,2025-03-03,Richards Bay,Home Appliances,Microwave,2,1800,3600
+657,2025-05-18,Richards Bay,Home Appliances,Kettle,5,350,1750
+658,2025-03-06,Durban,Electronics,Mouse,5,250,1250
+659,2025-08-30,Durban,Home Appliances,Kettle,2,350,700
+660,2025-12-04,Durban,Home Appliances,Kettle,5,350,1750
+661,2025-07-07,Richards Bay,Home Appliances,Kettle,4,350,1400
+662,2025-11-04,Richards Bay,Home Appliances,Toaster,5,400,2000
+663,2025-07-15,Empangeni,Home Appliances,Kettle,2,350,700
+664,2025-03-23,Richards Bay,Electronics,Monitor,4,2500,10000
+665,2025-02-11,Durban,Electronics,Laptop,5,8000,40000
+666,2025-04-23,Durban,Electronics,Mouse,5,250,1250
+667,2025-04-30,Durban,Home Appliances,Blender,1,650,650
+668,2025-05-10,Durban,Electronics,Laptop,1,8000,8000
+669,2025-08-30,Empangeni,Electronics,Laptop,2,8000,16000
+670,2025-08-20,Durban,Home Appliances,Blender,4,650,2600
+671,2025-09-04,Empangeni,Electronics,Monitor,3,2500,7500
+672,2025-08-02,Durban,Home Appliances,Blender,3,650,1950
+673,2025-12-09,Durban,Home Appliances,Toaster,1,400,400
+674,2025-03-28,Durban,Electronics,Keyboard,5,450,2250
+675,2025-07-19,Durban,Home Appliances,Blender,5,650,3250
+676,2025-04-19,Richards Bay,Home Appliances,Toaster,3,400,1200
+677,2025-06-01,Durban,Home Appliances,Blender,3,650,1950
+678,2025-10-04,Empangeni,Home Appliances,Kettle,4,350,1400
+679,2025-05-19,Richards Bay,Home Appliances,Toaster,4,400,1600
+680,2025-01-28,Richards Bay,Electronics,Keyboard,3,450,1350
+681,2025-09-18,Durban,Electronics,Keyboard,2,450,900
+682,2025-02-07,Richards Bay,Home Appliances,Microwave,2,1800,3600
+683,2025-12-03,Richards Bay,Home Appliances,Blender,4,650,2600
+684,2025-11-25,Empangeni,Home Appliances,Blender,1,650,650
+685,2025-02-18,Empangeni,Home Appliances,Toaster,2,400,800
+686,2025-06-18,Durban,Electronics,Monitor,1,2500,2500
+687,2025-09-23,Durban,Electronics,Mouse,2,250,500
+688,2025-12-13,Empangeni,Electronics,Monitor,4,2500,10000
+689,2025-06-30,Richards Bay,Home Appliances,Microwave,5,1800,9000
+690,2025-08-14,Richards Bay,Home Appliances,Blender,4,650,2600
+691,2025-07-02,Durban,Electronics,Mouse,1,250,250
+692,2025-11-30,Empangeni,Electronics,Laptop,3,8000,24000
+693,2025-10-05,Empangeni,Electronics,Laptop,2,8000,16000
+694,2025-06-21,Richards Bay,Electronics,Monitor,5,2500,12500
+695,2025-05-02,Empangeni,Home Appliances,Microwave,1,1800,1800
+696,2025-09-25,Durban,Home Appliances,Toaster,1,400,400
+697,2025-05-29,Durban,Home Appliances,Toaster,2,400,800
+698,2025-05-06,Empangeni,Home Appliances,Microwave,5,1800,9000
+699,2025-08-12,Richards Bay,Home Appliances,Blender,4,650,2600
+700,2025-12-11,Empangeni,Home Appliances,Blender,3,650,1950
+701,2025-09-26,Empangeni,Electronics,Monitor,5,2500,12500
+702,2025-08-01,Richards Bay,Electronics,Mouse,5,250,1250
+703,2025-02-19,Richards Bay,Electronics,Monitor,3,2500,7500
+704,2025-03-29,Durban,Home Appliances,Toaster,3,400,1200
+705,2025-07-08,Durban,Home Appliances,Microwave,3,1800,5400
+706,2025-07-10,Empangeni,Home Appliances,Blender,3,650,1950
+707,2025-01-30,Richards Bay,Electronics,Keyboard,5,450,2250
+708,2025-05-08,Durban,Electronics,Monitor,1,2500,2500
+709,2025-07-05,Durban,Home Appliances,Toaster,2,400,800
+710,2025-01-03,Durban,Electronics,Monitor,5,2500,12500
+711,2025-08-12,Empangeni,Electronics,Monitor,3,2500,7500
+712,2025-01-10,Durban,Electronics,Mouse,3,250,750
+713,2025-03-07,Durban,Home Appliances,Blender,3,650,1950
+714,2025-03-27,Empangeni,Home Appliances,Blender,5,650,3250
+715,2025-02-23,Durban,Electronics,Mouse,2,250,500
+716,2025-01-20,Richards Bay,Home Appliances,Microwave,1,1800,1800
+717,2025-08-11,Richards Bay,Home Appliances,Blender,3,650,1950
+718,2025-04-11,Empangeni,Home Appliances,Microwave,3,1800,5400
+719,2025-05-12,Empangeni,Electronics,Monitor,5,2500,12500
+720,2025-06-03,Durban,Home Appliances,Blender,3,650,1950
+721,2025-11-06,Richards Bay,Home Appliances,Microwave,5,1800,9000
+722,2025-02-07,Empangeni,Home Appliances,Kettle,2,350,700
+723,2025-02-26,Durban,Electronics,Monitor,4,2500,10000
+724,2025-04-29,Richards Bay,Electronics,Monitor,1,2500,2500
+725,2025-01-14,Richards Bay,Electronics,Monitor,5,2500,12500
+726,2025-12-02,Empangeni,Home Appliances,Blender,5,650,3250
+727,2025-09-11,Empangeni,Home Appliances,Toaster,4,400,1600
+728,2025-06-08,Richards Bay,Home Appliances,Microwave,2,1800,3600
+729,2025-06-01,Durban,Electronics,Laptop,3,8000,24000
+730,2025-04-27,Richards Bay,Electronics,Monitor,2,2500,5000
+731,2025-06-22,Empangeni,Electronics,Monitor,3,2500,7500
+732,2025-07-02,Durban,Home Appliances,Toaster,1,400,400
+733,2025-04-23,Richards Bay,Electronics,Mouse,4,250,1000
+734,2025-10-30,Richards Bay,Electronics,Monitor,3,2500,7500
+735,2025-04-28,Durban,Electronics,Laptop,4,8000,32000
+736,2025-07-17,Richards Bay,Electronics,Laptop,1,8000,8000
+737,2025-03-16,Richards Bay,Electronics,Keyboard,4,450,1800
+738,2025-11-21,Durban,Electronics,Laptop,2,8000,16000
+739,2025-05-18,Empangeni,Electronics,Monitor,5,2500,12500
+740,2025-04-17,Durban,Electronics,Keyboard,5,450,2250
+741,2025-07-17,Durban,Home Appliances,Microwave,5,1800,9000
+742,2025-02-20,Durban,Electronics,Keyboard,5,450,2250
+743,2025-02-04,Empangeni,Electronics,Keyboard,2,450,900
+744,2025-03-10,Durban,Electronics,Mouse,3,250,750
+745,2025-02-18,Durban,Home Appliances,Blender,5,650,3250
+746,2025-12-22,Empangeni,Electronics,Mouse,5,250,1250
+747,2025-05-06,Richards Bay,Electronics,Mouse,4,250,1000
+748,2025-05-09,Durban,Home Appliances,Toaster,2,400,800
+749,2025-07-01,Empangeni,Electronics,Monitor,1,2500,2500
+750,2025-07-07,Durban,Electronics,Monitor,4,2500,10000
+751,2025-06-01,Durban,Home Appliances,Toaster,4,400,1600
+752,2025-12-30,Empangeni,Electronics,Monitor,5,2500,12500
+753,2025-06-12,Richards Bay,Home Appliances,Microwave,4,1800,7200
+754,2025-12-02,Empangeni,Electronics,Monitor,2,2500,5000
+755,2025-08-05,Durban,Home Appliances,Toaster,2,400,800
+756,2025-11-25,Durban,Home Appliances,Microwave,4,1800,7200
+757,2025-03-25,Empangeni,Electronics,Monitor,3,2500,7500
+758,2025-01-21,Empangeni,Electronics,Mouse,3,250,750
+759,2025-01-07,Empangeni,Electronics,Laptop,3,8000,24000
+760,2025-06-09,Richards Bay,Home Appliances,Toaster,2,400,800
+761,2025-06-03,Empangeni,Electronics,Monitor,5,2500,12500
+762,2025-11-10,Durban,Electronics,Laptop,5,8000,40000
+763,2025-05-11,Richards Bay,Electronics,Mouse,5,250,1250
+764,2025-11-01,Richards Bay,Electronics,Mouse,5,250,1250
+765,2025-12-07,Durban,Electronics,Keyboard,1,450,450
+766,2025-06-10,Empangeni,Home Appliances,Kettle,1,350,350
+767,2025-11-23,Empangeni,Home Appliances,Kettle,4,350,1400
+768,2025-03-22,Durban,Home Appliances,Toaster,1,400,400
+769,2025-01-28,Empangeni,Home Appliances,Kettle,2,350,700
+770,2025-03-27,Durban,Electronics,Keyboard,1,450,450
+771,2025-07-17,Empangeni,Electronics,Laptop,2,8000,16000
+772,2025-12-07,Durban,Electronics,Laptop,2,8000,16000
+773,2025-03-07,Empangeni,Electronics,Mouse,1,250,250
+774,2025-05-05,Richards Bay,Electronics,Mouse,3,250,750
+775,2025-12-10,Richards Bay,Home Appliances,Microwave,4,1800,7200
+776,2025-02-28,Empangeni,Home Appliances,Blender,4,650,2600
+777,2025-11-15,Durban,Electronics,Keyboard,3,450,1350
+778,2025-01-20,Empangeni,Home Appliances,Blender,5,650,3250
+779,2025-08-02,Richards Bay,Home Appliances,Toaster,4,400,1600
+780,2025-03-20,Empangeni,Home Appliances,Blender,5,650,3250
+781,2025-09-27,Richards Bay,Electronics,Monitor,4,2500,10000
+782,2025-06-17,Empangeni,Home Appliances,Kettle,1,350,350
+783,2025-03-07,Durban,Electronics,Monitor,2,2500,5000
+784,2025-02-13,Durban,Home Appliances,Blender,3,650,1950
+785,2025-08-15,Empangeni,Electronics,Mouse,4,250,1000
+786,2025-10-06,Durban,Home Appliances,Toaster,4,400,1600
+787,2025-07-16,Richards Bay,Electronics,Keyboard,2,450,900
+788,2025-03-15,Durban,Electronics,Keyboard,4,450,1800
+789,2025-03-26,Richards Bay,Electronics,Monitor,5,2500,12500
+790,2025-02-11,Empangeni,Electronics,Laptop,2,8000,16000
+791,2025-09-20,Richards Bay,Electronics,Monitor,2,2500,5000
+792,2025-10-10,Empangeni,Home Appliances,Kettle,3,350,1050
+793,2025-08-08,Durban,Electronics,Keyboard,1,450,450
+794,2025-06-25,Richards Bay,Home Appliances,Toaster,5,400,2000
+795,2025-09-03,Richards Bay,Home Appliances,Kettle,4,350,1400
+796,2025-01-12,Richards Bay,Home Appliances,Blender,1,650,650
+797,2025-03-04,Durban,Home Appliances,Microwave,1,1800,1800
+798,2025-01-21,Empangeni,Home Appliances,Toaster,5,400,2000
+799,2025-09-17,Empangeni,Home Appliances,Kettle,2,350,700
+800,2025-09-04,Richards Bay,Electronics,Mouse,3,250,750
+801,2025-05-11,Durban,Home Appliances,Kettle,1,350,350
+802,2025-06-03,Empangeni,Electronics,Monitor,1,2500,2500
+803,2025-08-15,Durban,Home Appliances,Microwave,5,1800,9000
+804,2025-09-22,Empangeni,Electronics,Monitor,5,2500,12500
+805,2025-03-01,Durban,Electronics,Mouse,3,250,750
+806,2025-12-30,Durban,Electronics,Keyboard,2,450,900
+807,2025-05-11,Empangeni,Home Appliances,Kettle,2,350,700
+808,2025-06-05,Empangeni,Electronics,Mouse,5,250,1250
+809,2025-06-12,Empangeni,Home Appliances,Microwave,1,1800,1800
+810,2025-12-04,Empangeni,Electronics,Laptop,3,8000,24000
+811,2025-10-06,Empangeni,Electronics,Keyboard,1,450,450
+812,2025-04-18,Richards Bay,Electronics,Laptop,5,8000,40000
+813,2025-10-16,Durban,Home Appliances,Microwave,3,1800,5400
+814,2025-03-07,Richards Bay,Home Appliances,Blender,2,650,1300
+815,2025-02-16,Richards Bay,Home Appliances,Blender,4,650,2600
+816,2025-05-28,Durban,Home Appliances,Microwave,1,1800,1800
+817,2025-01-04,Empangeni,Home Appliances,Blender,3,650,1950
+818,2025-08-15,Durban,Electronics,Laptop,5,8000,40000
+819,2025-10-29,Empangeni,Home Appliances,Kettle,5,350,1750
+820,2025-02-08,Durban,Electronics,Monitor,4,2500,10000
+821,2025-11-29,Richards Bay,Electronics,Keyboard,4,450,1800
+822,2025-08-13,Empangeni,Electronics,Mouse,3,250,750
+823,2025-04-01,Empangeni,Electronics,Keyboard,3,450,1350
+824,2025-11-24,Empangeni,Home Appliances,Blender,4,650,2600
+825,2025-01-30,Richards Bay,Electronics,Keyboard,3,450,1350
+826,2025-03-25,Durban,Home Appliances,Microwave,3,1800,5400
+827,2025-04-12,Richards Bay,Electronics,Laptop,2,8000,16000
+828,2025-03-24,Empangeni,Home Appliances,Microwave,1,1800,1800
+829,2025-10-02,Durban,Electronics,Keyboard,3,450,1350
+830,2025-06-22,Richards Bay,Electronics,Monitor,4,2500,10000
+831,2025-09-08,Richards Bay,Home Appliances,Microwave,1,1800,1800
+832,2025-10-02,Richards Bay,Electronics,Laptop,4,8000,32000
+833,2025-11-13,Durban,Electronics,Monitor,5,2500,12500
+834,2025-11-16,Durban,Home Appliances,Microwave,1,1800,1800
+835,2025-03-30,Empangeni,Home Appliances,Blender,4,650,2600
+836,2025-08-15,Durban,Electronics,Keyboard,5,450,2250
+837,2025-07-15,Richards Bay,Electronics,Keyboard,1,450,450
+838,2025-09-21,Empangeni,Electronics,Monitor,4,2500,10000
+839,2025-04-20,Empangeni,Electronics,Laptop,5,8000,40000
+840,2025-03-03,Durban,Electronics,Laptop,5,8000,40000
+841,2025-02-04,Richards Bay,Home Appliances,Blender,4,650,2600
+842,2025-09-12,Durban,Home Appliances,Blender,2,650,1300
+843,2025-12-23,Richards Bay,Home Appliances,Kettle,4,350,1400
+844,2025-07-20,Durban,Electronics,Monitor,1,2500,2500
+845,2025-02-04,Durban,Electronics,Laptop,4,8000,32000
+846,2025-01-08,Durban,Electronics,Mouse,1,250,250
+847,2025-03-17,Empangeni,Home Appliances,Toaster,4,400,1600
+848,2025-05-27,Empangeni,Home Appliances,Toaster,1,400,400
+849,2025-08-20,Durban,Electronics,Monitor,5,2500,12500
+850,2025-06-06,Richards Bay,Electronics,Keyboard,4,450,1800
+851,2025-01-28,Empangeni,Electronics,Monitor,4,2500,10000
+852,2025-03-08,Empangeni,Electronics,Monitor,5,2500,12500
+853,2025-06-11,Richards Bay,Electronics,Monitor,2,2500,5000
+854,2025-09-14,Richards Bay,Home Appliances,Toaster,1,400,400
+855,2025-07-29,Durban,Home Appliances,Microwave,1,1800,1800
+856,2025-09-19,Empangeni,Home Appliances,Kettle,4,350,1400
+857,2025-12-28,Durban,Electronics,Keyboard,3,450,1350
+858,2025-04-19,Durban,Electronics,Laptop,5,8000,40000
+859,2025-08-25,Durban,Electronics,Keyboard,3,450,1350
+860,2025-02-18,Empangeni,Home Appliances,Kettle,5,350,1750
+861,2025-12-19,Empangeni,Electronics,Laptop,3,8000,24000
+862,2025-09-02,Durban,Home Appliances,Toaster,5,400,2000
+863,2025-12-29,Empangeni,Home Appliances,Blender,2,650,1300
+864,2025-09-22,Durban,Home Appliances,Microwave,1,1800,1800
+865,2025-01-17,Durban,Electronics,Laptop,1,8000,8000
+866,2025-07-02,Durban,Electronics,Keyboard,3,450,1350
+867,2025-07-11,Richards Bay,Home Appliances,Toaster,5,400,2000
+868,2025-11-29,Richards Bay,Home Appliances,Microwave,3,1800,5400
+869,2025-01-01,Richards Bay,Home Appliances,Microwave,5,1800,9000
+870,2025-04-19,Durban,Electronics,Monitor,5,2500,12500
+871,2025-10-28,Empangeni,Home Appliances,Blender,1,650,650
+872,2025-09-07,Durban,Home Appliances,Toaster,4,400,1600
+873,2025-12-13,Empangeni,Home Appliances,Blender,1,650,650
+874,2025-08-03,Durban,Home Appliances,Toaster,5,400,2000
+875,2025-12-04,Empangeni,Home Appliances,Toaster,4,400,1600
+876,2025-06-10,Richards Bay,Electronics,Mouse,4,250,1000
+877,2025-05-27,Richards Bay,Electronics,Monitor,2,2500,5000
+878,2025-04-23,Durban,Electronics,Monitor,4,2500,10000
+879,2025-08-31,Richards Bay,Electronics,Monitor,2,2500,5000
+880,2025-10-12,Durban,Electronics,Laptop,2,8000,16000
+881,2025-11-03,Richards Bay,Electronics,Mouse,2,250,500
+882,2025-07-29,Richards Bay,Home Appliances,Kettle,2,350,700
+883,2025-02-08,Richards Bay,Home Appliances,Microwave,1,1800,1800
+884,2025-04-27,Empangeni,Electronics,Monitor,3,2500,7500
+885,2025-12-16,Empangeni,Home Appliances,Kettle,3,350,1050
+886,2025-09-25,Richards Bay,Electronics,Laptop,1,8000,8000
+887,2025-11-07,Durban,Electronics,Keyboard,1,450,450
+888,2025-12-23,Durban,Home Appliances,Toaster,2,400,800
+889,2025-05-07,Richards Bay,Home Appliances,Microwave,1,1800,1800
+890,2025-10-21,Durban,Electronics,Laptop,1,8000,8000
+891,2025-05-26,Richards Bay,Home Appliances,Microwave,3,1800,5400
+892,2025-05-02,Empangeni,Home Appliances,Kettle,1,350,350
+893,2025-12-20,Richards Bay,Electronics,Monitor,4,2500,10000
+894,2025-06-21,Richards Bay,Electronics,Keyboard,4,450,1800
+895,2025-02-17,Empangeni,Electronics,Laptop,3,8000,24000
+896,2025-04-28,Durban,Electronics,Keyboard,1,450,450
+897,2025-06-05,Durban,Home Appliances,Blender,2,650,1300
+898,2025-02-25,Durban,Home Appliances,Toaster,4,400,1600
+899,2025-10-02,Durban,Electronics,Laptop,4,8000,32000
+900,2025-05-06,Richards Bay,Electronics,Mouse,4,250,1000
+901,2025-10-21,Durban,Electronics,Laptop,1,8000,8000
+902,2025-06-25,Empangeni,Home Appliances,Blender,2,650,1300
+903,2025-04-23,Durban,Electronics,Laptop,4,8000,32000
+904,2025-12-10,Richards Bay,Electronics,Mouse,5,250,1250
+905,2025-02-14,Empangeni,Electronics,Keyboard,3,450,1350
+906,2025-08-22,Richards Bay,Electronics,Keyboard,3,450,1350
+907,2025-05-05,Richards Bay,Electronics,Mouse,3,250,750
+908,2025-05-02,Durban,Home Appliances,Kettle,2,350,700
+909,2025-05-04,Durban,Home Appliances,Kettle,2,350,700
+910,2025-10-01,Durban,Electronics,Keyboard,4,450,1800
+911,2025-03-18,Richards Bay,Electronics,Laptop,5,8000,40000
+912,2025-04-19,Empangeni,Home Appliances,Toaster,4,400,1600
+913,2025-06-14,Durban,Electronics,Monitor,5,2500,12500
+914,2025-06-11,Durban,Electronics,Laptop,5,8000,40000
+915,2025-12-09,Richards Bay,Home Appliances,Microwave,5,1800,9000
+916,2025-12-20,Durban,Electronics,Keyboard,2,450,900
+917,2025-12-07,Empangeni,Electronics,Keyboard,2,450,900
+918,2025-01-21,Richards Bay,Home Appliances,Toaster,4,400,1600
+919,2025-04-02,Richards Bay,Home Appliances,Toaster,4,400,1600
+920,2025-04-21,Empangeni,Home Appliances,Blender,5,650,3250
+921,2025-09-30,Richards Bay,Electronics,Keyboard,4,450,1800
+922,2025-04-14,Empangeni,Electronics,Monitor,2,2500,5000
+923,2025-10-02,Durban,Electronics,Laptop,2,8000,16000
+924,2025-01-08,Durban,Home Appliances,Toaster,5,400,2000
+925,2025-06-13,Empangeni,Electronics,Laptop,5,8000,40000
+926,2025-04-27,Empangeni,Electronics,Keyboard,3,450,1350
+927,2025-02-16,Empangeni,Electronics,Keyboard,5,450,2250
+928,2025-01-05,Durban,Home Appliances,Kettle,3,350,1050
+929,2025-02-15,Empangeni,Home Appliances,Blender,4,650,2600
+930,2025-05-27,Empangeni,Electronics,Monitor,1,2500,2500
+931,2025-08-24,Empangeni,Home Appliances,Blender,4,650,2600
+932,2025-08-16,Empangeni,Home Appliances,Toaster,2,400,800
+933,2025-08-04,Richards Bay,Electronics,Keyboard,1,450,450
+934,2025-07-22,Durban,Home Appliances,Toaster,3,400,1200
+935,2025-06-28,Durban,Electronics,Keyboard,2,450,900
+936,2025-03-23,Richards Bay,Home Appliances,Microwave,3,1800,5400
+937,2025-12-31,Richards Bay,Home Appliances,Toaster,4,400,1600
+938,2025-11-24,Durban,Home Appliances,Blender,1,650,650
+939,2025-08-13,Richards Bay,Electronics,Laptop,1,8000,8000
+940,2025-11-21,Durban,Home Appliances,Toaster,3,400,1200
+941,2025-10-14,Richards Bay,Home Appliances,Toaster,5,400,2000
+942,2025-01-22,Durban,Home Appliances,Blender,2,650,1300
+943,2025-11-19,Empangeni,Home Appliances,Microwave,3,1800,5400
+944,2025-11-16,Empangeni,Electronics,Mouse,2,250,500
+945,2025-07-13,Durban,Home Appliances,Kettle,4,350,1400
+946,2025-07-03,Empangeni,Home Appliances,Blender,3,650,1950
+947,2025-01-19,Empangeni,Electronics,Laptop,3,8000,24000
+948,2025-04-23,Richards Bay,Home Appliances,Blender,2,650,1300
+949,2025-03-06,Durban,Home Appliances,Microwave,3,1800,5400
+950,2025-02-06,Durban,Home Appliances,Kettle,1,350,350
+951,2025-07-07,Durban,Home Appliances,Blender,5,650,3250
+952,2025-06-13,Richards Bay,Home Appliances,Toaster,1,400,400
+953,2025-10-17,Empangeni,Electronics,Mouse,1,250,250
+954,2025-12-24,Richards Bay,Home Appliances,Microwave,4,1800,7200
+955,2025-07-07,Durban,Electronics,Keyboard,3,450,1350
+956,2025-02-14,Durban,Home Appliances,Kettle,2,350,700
+957,2025-12-24,Empangeni,Electronics,Keyboard,3,450,1350
+958,2025-06-11,Empangeni,Home Appliances,Blender,1,650,650
+959,2025-11-18,Empangeni,Electronics,Monitor,4,2500,10000
+960,2025-07-03,Richards Bay,Electronics,Mouse,5,250,1250
+961,2025-10-17,Richards Bay,Home Appliances,Toaster,4,400,1600
+962,2025-04-28,Durban,Electronics,Keyboard,3,450,1350
+963,2025-10-22,Durban,Home Appliances,Toaster,5,400,2000
+964,2025-06-07,Durban,Electronics,Laptop,1,8000,8000
+965,2025-02-22,Richards Bay,Home Appliances,Kettle,5,350,1750
+966,2025-08-02,Richards Bay,Electronics,Laptop,1,8000,8000
+967,2025-01-10,Empangeni,Electronics,Laptop,2,8000,16000
+968,2025-06-09,Empangeni,Electronics,Monitor,4,2500,10000
+969,2025-02-22,Richards Bay,Home Appliances,Microwave,2,1800,3600
+970,2025-07-24,Richards Bay,Home Appliances,Microwave,4,1800,7200
+971,2025-01-12,Richards Bay,Home Appliances,Toaster,2,400,800
+972,2025-12-04,Empangeni,Home Appliances,Toaster,2,400,800
+973,2025-12-27,Durban,Home Appliances,Toaster,3,400,1200
+974,2025-08-29,Empangeni,Home Appliances,Toaster,1,400,400
+975,2025-10-01,Empangeni,Home Appliances,Kettle,2,350,700
+976,2025-12-09,Empangeni,Home Appliances,Microwave,1,1800,1800
+977,2025-11-21,Durban,Home Appliances,Blender,1,650,650
+978,2025-06-05,Richards Bay,Home Appliances,Blender,5,650,3250
+979,2025-04-17,Richards Bay,Electronics,Laptop,1,8000,8000
+980,2025-06-11,Empangeni,Electronics,Laptop,3,8000,24000
+981,2025-05-21,Richards Bay,Home Appliances,Toaster,3,400,1200
+982,2025-06-28,Durban,Electronics,Laptop,4,8000,32000
+983,2025-08-06,Durban,Electronics,Laptop,2,8000,16000
+984,2025-08-05,Richards Bay,Electronics,Laptop,4,8000,32000
+985,2025-08-23,Durban,Electronics,Mouse,5,250,1250
+986,2025-01-24,Richards Bay,Home Appliances,Kettle,1,350,350
+987,2025-10-08,Empangeni,Electronics,Laptop,4,8000,32000
+988,2025-12-06,Richards Bay,Electronics,Laptop,5,8000,40000
+989,2025-10-20,Empangeni,Electronics,Keyboard,4,450,1800
+990,2025-10-31,Richards Bay,Electronics,Laptop,5,8000,40000
+991,2025-12-21,Richards Bay,Electronics,Monitor,1,2500,2500
+992,2025-09-13,Empangeni,Home Appliances,Blender,2,650,1300
+993,2025-12-27,Richards Bay,Electronics,Keyboard,4,450,1800
+994,2025-07-29,Durban,Electronics,Laptop,5,8000,40000
+995,2025-01-31,Empangeni,Home Appliances,Kettle,4,350,1400
+996,2025-11-25,Empangeni,Home Appliances,Blender,1,650,650
+997,2025-04-10,Durban,Electronics,Keyboard,1,450,450
+998,2025-08-25,Empangeni,Home Appliances,Toaster,5,400,2000
+999,2025-10-01,Richards Bay,Electronics,Laptop,4,8000,32000
+1000,2025-05-29,Empangeni,Electronics,Monitor,4,2500,10000
